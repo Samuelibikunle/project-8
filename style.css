@@ -1,0 +1,52 @@
+form{
+    display: flex;
+  gap: 0px;
+
+}
+
+.signin{
+list-style-type: none;
+margin-top: 100px;
+text-align: center;
+margin-left: 350px;
+background-color:white;
+font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+border-radius: 20px 0px 0px 20px ;
+border: solid white;
+box-shadow: 3px 3px 3px;
+}
+#Blue{
+text-align: center;
+margin-top: 100px;
+background-color: aqua;
+font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+border-radius: 0px 20px 20px 0px;
+align-items: center;
+color: white;
+box-shadow: 10px 30px 300px;
+
+}
+.placeholder input{
+    padding: 10px 30px;
+    gap: 20px;
+}
+
+button{
+    padding: 10px 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: aqua;
+    color: white;
+}
+h4{
+    font-size: 20px;
+}
+p{
+    font-size: 20px;
+}
+.signin nav{
+    display: flex;
+    justify-content:space-around;
+}
